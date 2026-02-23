@@ -1,0 +1,31 @@
+<html>
+
+<head>
+<title>Controllo parola</title>
+</head>
+
+<body>
+
+<p>Se scrivi "hello", comparirà un avviso che dice che la parola è stata riconosciuta. In caso contrario, ti dirà che non è stata riconosciuta.</p>
+
+<input type="text" id="testo">
+
+<button onclick="controlla()">Controlla</button>
+
+<script>
+
+function controlla() {
+let valore = document.getElementById("testo").value;
+
+if (valore === "hello") {
+alert("La parola 'hello' è stata riconosciuta");
+} else {
+alert("La parola 'hello' non è stata riconosciuta");
+}
+}
+
+</script>
+
+</body>
+
+</html>
